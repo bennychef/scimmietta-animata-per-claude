@@ -1,0 +1,6 @@
+{
+  "name": "scimmietta",
+  "version": "0.4.5",
+  "description": "Una scimmietta animata che passeggia sopra il prompt, aspetta mentre Claude lavora ed esulta quando ha finito",
+  "types": "./types/index.d.ts"
+}
